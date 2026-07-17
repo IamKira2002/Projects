@@ -13,7 +13,6 @@ performance, and customer satisfaction.
 ==========================================
 */
 
--- test add
 
 CREATE DATABASE crdb;
 USE crdb;
